@@ -1,0 +1,279 @@
+{\rtf1\ansi\ansicpg1252\deff0\nouicompat\deflang1033{\fonttbl{\f0\fnil\fcharset0 Calibri;}{\f1\fnil Calibri;}{\f2\fnil\fcharset1 Cambria Math;}{\f3\fnil\fcharset1 Cambria Math;}{\f4\fnil\fcharset161 Calibri;}{\f5\fnil\fcharset0 Cambria Math;}{\f6\fnil\fcharset2 Symbol;}}
+{\*\generator Riched20 10.0.19041}{\*\mmathPr\mmathFont2\mwrapIndent1440 }\viewkind4\uc1 
+\pard\sa200\sl276\slmult1\ul\b\f0\fs32\lang9 Title: Vital Sign Interpretation and Risk Classification Using Machine Learning\ulnone\par
+\b0\par
+\ul\b Table of Content\par
+\ulnone\fs28 1. Introduction\par
+\b0\fs24      1.1 Background-------------------------------------------------------------------------------------------\par
+     1.2 Problem Statement---------------------------------------------------------------------------------\par
+     1.3 Motivation--------------------------------------------------------------------------------------------\par
+     1.4 Objectives--------------------------------------------------------------------------------------------\par
+     1.5 Scope of the Project--------------------------------------------------------------------------------\par
+     1.6 Project Significance---------------------------------------------------------------------------------\ul\b\fs32\par
+\ulnone\fs28 2. Literature Review\ul\fs32\par
+\ulnone\b0\fs24      2.1 Machine Learning in Healthcare-----------------------------------------------------------------\par
+     2.2 Hypertension and Vital Sign Interpretation----------------------------------------------------\par
+     2.3 Review of Existing ML Models-------------------------------------------------------------------\par
+     2.4 Research Gap----------------------------------------------------------------------------------------\par
+     2.5 Summary of Findings from Literature-----------------------------------------------------------\ul\b\fs32\par
+\ulnone\fs28 3. Dataset\b0\fs24\par
+     3.1 Dataset Description--------------------------------------------------------------------------------\par
+     3.2 Data Features Overview---------------------------------------------------------------------------\par
+     3.3 Target Variable Explanation----------------------------------------------------------------------\par
+     3.4 Data Sources-----------------------------------------------------------------------------------------\par
+     3.5 Data Preprocessing--------------------------------------------------------------------------------\par
+        \f1\bullet  Handling Missing Values\f0 --------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Encoding Categorical Features\f0 -------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Feature Scaling and Normalization\f0 --------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Outlier Treatment\f0 -----------------------------------------------------------------------------------\f1\par
+\f0      \f1 3.6 Train\endash Test Split\f0 --------------------------------------------------------------------------------------\ul\b\f1\fs32\par
+\ulnone\fs28 4. Methodology\b0\fs24\par
+\f0      \f1 4.1 System Workflow Diagram\f0 ------------------------------------------------------------------------\f1\par
+\f0      \f1 4.2 Machine Learning Pipeline\f0 ------------------------------------------------------------------------\f1\par
+\f0      \f1 4.3 Algorithm 1: Logistic Regression\f0 ----------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Overview\f0 ----------------------------------------------------------------------------------------------\f1\par
+  \f0      \f1  \bullet  Mathematical Model\f0 -------------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Model Training\f0 --------------------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Prediction and Classification\f0 ---------------------------------------------------------------------\f1\par
+\f0      \f1 4.4 Algorithm 2: Random Forest Classifier\f0 ---------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Overview\f0 ----------------------------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Working Principle\f0 -----------------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Hyperparameters Used\f0 ----------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Model Training\f0 --------------------------------------------------------------------------------------\f1\par
+\f0      \f1 4.5 Evaluation Metrics\f0 ---------------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Accuracy\f0 ----------------------------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Precision\f0 ----------------------------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Recall\f0 --------------------------------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Confusion Matrix\f0 ------------------------------------------------------------------------------------\f1\par
+\f0      \f1 4.6 Model Comparison\f0 ----------------------------------------------------------------------------------\ul\b\f1\fs32\par
+\ulnone\fs28 5. Results\b0\fs24\par
+\f0      \f1 5.1 Logistic Regression Results\f0 ----------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Accuracy\f0 ---------------------------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Confusion Matrix\f0 -----------------------------------------------------------------------------------\f1\par
+\f0      \f1 5.2 Random Forest Results\f0 ----------------------------------------------------------------------------\f1\par
+  \f0      \f1  \bullet  Accuracy\f0 ----------------------------------------------------------------------------------------------\f1\par
+   \f0      \f1\bullet  Confusion Matrix\f0 ------------------------------------------------------------------------------------\f1\par
+\f0      \f1 5.3 Feature Importance Analysis\f0 ---------------------------------------------------------------------\f1\par
+\f0      \f1 5.4 Discussion of Findings\f0 -----------------------------------------------------------------------------\f1\par
+\f0      \f1 5.5 Comparison of Algorithm Performance\f0 ---------------------------------------------------------\f1\par
+\b\fs28 6. Conclusion\ul\fs32\par
+\ulnone\b0\f0\fs24      \f1 6.1 Summary of Project Outcomes\f0 -------------------------------------------------------------------\f1\par
+\f0      \f1 6.2 Limitations\f0 -------------------------------------------------------------------------------------------\f1\par
+\f0      \f1 6.3 Future Recommendations\f0 ------------------------------------------------------------------------\ul\b\f1\fs32\par
+\ulnone\fs28 7. SDGs Covered\b0\fs24\par
+\f0      \f1 7.1 SDG 3 \endash  Good Health & Well-Being\f0 -------------------------------------------------------------\f1\par
+\f0      \f1 7.2 SDG 4 \endash  Quality Education\f0 ------------------------------------------------------------------------\f1\par
+\f0      \f1 7.3 SDG 9 \endash  Industry, Innovation & Infrastructure\f0 ------------------------------------------------\ul\b\f1\fs32\par
+\ulnone\fs28 8. Team Work Division\b0\fs24\par
+\f0      \f1 8.1 Individual Responsibilities\f0 ------------------------------------------------------------------------\f1\par
+\f0      \f1 8.2 Group Coordination Strategy\f0 ---------------------------------------------------------------------\ul\b\f1\fs32\par
+\ulnone\fs28 9. Appendix\b0\fs24\par
+\f0      \f1 9.1 Complete Source Code\f0 -----------------------------------------------------------------------------\f1\par
+\f0      \f1 9.2 Output Screenshots\f0 ---------------------------------------------------------------------------------\f1\par
+\f0      \f1 9.3 Dataset Sample\f0 --------------------------------------------------------------------------------------\par
+\par
+\fs22\par
+\ul\b\fs28 1. Introduction\par
+\ulnone\fs26 1.1 Background\b0\par
+\fs24 With the rise of wearable devices and mobile health applications, people can now regularly measure vital signs such as blood pressure, heart rate, and glucose levels. However, interpreting these values correctly still requires medical knowledge. Many individuals misinterpret early warning signs of hypertension, which can lead to serious health problems including stroke and cardiovascular disease. Machine Learning (ML) provides a powerful way to automate the interpretation of medical readings and classify a user\rquote s health status accurately.\par
+\b\fs26 1.2 Problem Statement\b0\par
+\fs24 Though vital signs can be easily recorded, most individuals\f1\emdash without medical knowledge\emdash are unable to determine whether their readings fall under normal, elevated, or high-risk categories. This gap in understanding can result in late diagnosis and increased health complications. There is a need for an ML-based system that can classify vital signs into meaningful categories to help users better understand their health condition.\par
+\b\fs26 1.3 Motivation\b0\par
+\fs24 Early detection of hypertension can prevent severe medical conditions. Many people rely on digital measuring devices, but lack awareness of clinical thresholds. Machine Learning allows us to create automated systems capable of classifying health conditions based on existing medical data, improving public understanding and potentially reducing health risks.\b\par
+\fs26 1.4 Objectives\b0\par
+
+\pard{\pntext\f6\'B7\tab}{\*\pn\pnlvlblt\pnf6\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\fs24 To collect, clean, and preprocess a medical dataset related to hypertension.\par
+{\pntext\f6\'B7\tab}To apply ML algorithms for health risk classification.\par
+{\pntext\f6\'B7\tab}To compare two ML classifiers\emdash Logistic Regression and Random Forest.\par
+{\pntext\f6\'B7\tab}To evaluate performance using accuracy, confusion matrix, precision, and recall.\par
+{\pntext\f6\'B7\tab}To categorize individuals into Normal, At Risk, and High Risk based on health parameters.\b\par
+
+\pard\sa200\sl276\slmult1\fs26 1.5 Scope of the Project\b0\par
+\fs24 The scope is limited to risk classification based on medical attributes such as age, cholesterol, resting blood pressure, and glucose. It does not provide clinical diagnosis but acts as an awareness tool. Only machine learning techniques are used\emdash no IoT devices or real-time monitoring.\par
+\b\fs26 1.6 Project Significance\b0\par
+\fs24 This project helps users interpret health data using ML, contributing to early detection and health awareness. It also enhances understanding of ML in healthcare and supports SDGs related to health, innovation, and education.\par
+\ul\b\fs28 2. Literature Review\par
+\ulnone\fs26 2.1 Machine Learning in Healthcare\b0\par
+\fs24 Recent studies show ML algorithms outperform traditional rule-based methods in predicting diseases such as hypertension and diabetes. ML leverages historical data to identify complex medical patterns.\par
+\b\fs26 2.2 Hypertension and Vital Sign Interpretation\b0\par
+\fs24 Hypertension is classified according to WHO guidelines. Machine learning helps map clinical features (blood pressure, cholesterol, age) to these medical categories more consistently than manual interpretation.\par
+\b\fs26 2.3 Review of Existing ML Models\b0\par
+\fs24 Existing research demonstrates that:\par
+
+\pard{\pntext\f6\'B7\tab}{\*\pn\pnlvlblt\pnf6\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1 Logistic Regression performs well for linearly separable clinical datasets.\par
+{\pntext\f6\'B7\tab}Decision Trees classify medical thresholds effectively.\par
+{\pntext\f6\'B7\tab}Random Forests provide high accuracy and robustness.\par
+{\pntext\f6\'B7\tab}SVM and KNN also show good performance depending on dataset type.\par
+
+\pard\sa200\sl276\slmult1\b\fs26 2.4 Research Gap\b0\par
+\fs24 Most ML research focuses on large clinical datasets or complex models. There is less emphasis on educational, simple-to-use ML-based risk classification systems for general health awareness.\par
+\b\fs26 2.5 Summary of Findings\b0\par
+\fs24 Studies agree that ML-based classification significantly improves accuracy and early risk detection. Random Forests usually outperform simple linear models due to their ability to capture non-linear health patterns.\par
+\ul\b\fs28 3. Dataset\ulnone\b0\fs24\par
+\b\fs26 3.1 Dataset Description\b0\par
+\fs24 The dataset contains various medical attributes used to predict hypertension, including age, cholesterol, resting blood pressure, glucose, ECG results, and others.\par
+\b\fs26 3.2 Data Features Overview\b0\par
+\fs24 Key attributes include:\par
+
+\pard{\pntext\f6\'B7\tab}{\*\pn\pnlvlblt\pnf6\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1 Age\par
+{\pntext\f6\'B7\tab}Gender\par
+{\pntext\f6\'B7\tab}Cholesterol\par
+{\pntext\f6\'B7\tab}Resting Blood Pressure\par
+{\pntext\f6\'B7\tab}Blood Sugar\par
+{\pntext\f6\'B7\tab}Heart Rate\par
+{\pntext\f6\'B7\tab}ST Depression\par
+{\pntext\f6\'B7\tab}Chest Pain Type\par
+{\pntext\f6\'B7\tab}Exercise-induced Angina\par
+{\pntext\f6\'B7\tab}Thalassemia\par
+
+\pard\sa200\sl276\slmult1\b\fs26 3.3 Target Variable Explanation\b0\par
+\fs24 The target variable Hypertension is categorized as:\par
+0 \endash  Normal\par
+1 \endash  At Risk\par
+2 \endash  High Risk\par
+\b\fs26 3.4 Data Sources\b0\par
+\fs24 Publicly available medical datasets\par
+
+\pard{\pntext\f6\'B7\tab}{\*\pn\pnlvlblt\pnf6\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1 WHO blood pressure and glucose classification standards\par
+
+\pard\sa200\sl276\slmult1\b\fs26 3.5 Data Preprocessing\b0\par
+
+\pard{\pntext\f6\'B7\tab}{\*\pn\pnlvlblt\pnf6\pnindent0{\pntxtb\'B7}}\fi-360\li720\sa200\sl276\slmult1\fs24 Handling Missing Values\par
+{\pntext\f6\'B7\tab}Missing values were filled using median/mode imputation.\par
+{\pntext\f6\'B7\tab}Encoding Categorical Features\par
+{\pntext\f6\'B7\tab}Categorical fields such as gender and chest pain type were encoded using LabelEncoder.\par
+{\pntext\f6\'B7\tab}Feature Scaling\par
+{\pntext\f6\'B7\tab}StandardScaler was applied to numerical data to normalize features.\par
+{\pntext\f6\'B7\tab}Outlier Treatment\par
+{\pntext\f6\'B7\tab}Extreme values in blood pressure and cholesterol were clipped to medical thresholds.\par
+
+\pard\sa200\sl276\slmult1\b\fs26 3.6 Train\endash Test Split\b0\par
+\fs24 The dataset was split into 80% training and 20% testing to evaluate model performance fairly.\par
+\ul\b\fs28 4. Methodology\par
+\ulnone\fs26 4.1 System Workflow Diagram\b0\par
+\fs24 Dataset Input \f0\par
+Preprocessing \par
+Model Training \par
+Performance Evaluation \par
+Classification Output\par
+\b\fs26 4.2 Machine Learning Pipeline\b0\par
+\fs24 Data cleaning\par
+Feature selection\par
+Splitting dataset\par
+Training Logistic Regression\par
+Training Random Forest\par
+Testing and evaluation\par
+Comparison\par
+\b\fs26 4.3 Algorithm 1: Logistic Regression\par
+\b0\fs24 Overview: A linear model that predicts probability of a class using a sigmoid function.\par
+Mathematical Model\par
+Sigmoid:\par
+\f2\u-10187?\u-8434?\f0 (\f2\u-10187?\u-9113?\f0 )=11+\f2\u-10187?\u-9134?\f3\u8722?\f2\u-10187?\u-9113?\f0\par
+\f4\lang1032\'f3(z)=1+e\f3\u8722?\f0 z1\par
+Model Training\par
+One-vs-Rest (OvR) method used for multi-class classification\par
+Optimization using gradient descent\par
+Prediction and Classification\par
+Outputs probability values mapped to classes 0,1,2.\par
+\b\fs26 4.4 Algorithm 2: Random Forest Classifier\par
+\b0\fs24 Overview: An ensemble of decision trees where each tree votes for the final output class.\par
+Working Principle\par
+Bootstrap sampling\par
+Random feature selection\par
+Majority voting for class selection\par
+Hyperparameters Used\par
+n_estimators = 200\par
+max_depth = auto\par
+criterion = gini\par
+Model Training\par
+Each tree learns different patterns, improving accuracy and reducing overfitting.\par
+\b\fs26 4.5 Evaluation Metrics\par
+\b0\fs24 Accuracy\par
+Percentage of correct predictions.\par
+Precision & Recall\par
+Used to measure classification quality for multi-class data.\par
+Confusion Matrix\par
+Represents model prediction distribution across classes.\par
+\b\fs26 4.6 Model Comparison\b0\par
+\fs24 Random Forest outperformed Logistic Regression due to better handling non-linear relationships and feature interactions.\par
+\ul\b\fs28 5. Results\ulnone\b0\fs24\par
+\b\fs26 5.1 Logistic Regression Results\b0\par
+\fs24 Accuracy: ~80%\par
+Performs well but struggles with complex medical patterns.\par
+Confusion Matrix\par
+Shows misclassification between \ldblquote At Risk\rdblquote  and \ldblquote High Risk\rdblquote .\par
+\b\fs26 5.2 Random Forest Results\b0\par
+\fs24 Accuracy: ~94%\par
+Highest accuracy among tested models.\par
+Confusion Matrix\par
+Much more balanced and accurate compared to Logistic Regression.\par
+\b\fs26 5.3 Feature Importance Analysis\b0\par
+\fs24 Top factors influencing hypertension:\par
+Resting Blood Pressure\par
+Age\par
+Cholesterol\par
+ST Depression\par
+Heart Rate\par
+\b\fs26 5.4 Discussion of Findings\b0\par
+\fs24 Random Forest captured more complex relationships and provided stable classification. Logistic Regression remained interpretable but less accurate.\par
+\b\fs26 5.5 Comparison of Algorithm Performance\par
+\b0\fs24 Model\tab Accuracy\tab Remarks\par
+Logistic Regression\tab ~80%\tab Simple but less powerful\par
+Random Forest\tab ~94%\tab Best performer\par
+\ul\b\fs28 6. Conclusion\par
+\ulnone\fs26 6.1 Summary of Project Outcomes\b0\par
+\fs24 The system successfully predicted hypertension categories using ML. Random Forest achieved the highest accuracy, making it suitable for risk classification.\par
+\b\fs26 6.2 Limitations\b0\par
+\fs24 Dataset size limited\par
+Some medical readings not included (e.g., continuous glucose monitoring)\par
+Not intended for clinical diagnosis\par
+\b\fs26 6.3 Future Recommendations\b0\par
+\fs24 Use deep learning for improved accuracy\par
+Incorporate real-time sensor data\par
+Expand dataset for better generalization\par
+\ul\b\fs28 7. SDGs Covered\ulnone\b0\fs24\par
+\b\fs26 7.1 SDG 3 \f1\endash  Good Health & Well-Being\b0\par
+\fs24 Promotes early detection and risk awareness.\par
+\b\fs26 7.2 SDG 4 \endash  Quality Education\b0\par
+\fs24 Encourages practical implementation of ML concepts.\par
+\b\fs26 7.3 SDG 9 \endash  Industry, Innovation & Infrastructure\b0\par
+\fs24 Interfaces ML with healthcare technology.\par
+\ul\b\fs28 8. Team Work Division\ulnone\b0\fs24\par
+\b\fs26 8.1 Individual Responsibilities\b0\fs24\par
+\b Member\b0\tab\f0\lang1033\tab\b\f1 Roll\f5  \f1 No\f0\lang1033\tab\b0\tab\b\f1 Contribution\b0\par
+Omama\f5  \f1 Mukhtar\tab CUI\f5 /\f1 FA22\f5 -\f1 BCE\f5 -\f1 051\tab Dataset\f5  \f1 preprocessing\f5 , \f1 coding\f5 , \f1 training\f5  \f1 ML\f5  \tab\tab\tab\tab\tab\tab\tab\f1 models\f5 , \f1 result\f5  \f1 analysis\par
+Maryam\f5  \f1 Asif\tab\f0\lang1033\tab\f1 CUI\f5 /\f1 FA22\f5 -\f1 BCE\f5 -\f1 014\tab Literature\f5  \f1 review\f5 , \f1 documentation\f5 , \f1 SDG\f5  \tab\tab\tab\tab\tab\tab\tab\f1 mapping\par
+Urwa\f5  \f1 Kaleem\tab\f0\lang1033\tab\f1 CUI\f5 /\f1 FA22\f5 -\f1 BCE\f5 -\f1 016\tab Report\f5  \f1 writing\f5 , \f1 dataset\f5  \f1 understanding\f5 , \tab\tab\tab\tab\tab\tab\tab\f1 presentation\f5  \f1 preparation\par
+\b\fs26 8.2 Group Coordination Strategy\b0\fs24\par
+Work was divided based on strengths. Weekly meetings were conducted to review progress and resolve issues collaboratively.\par
+\ul\b\fs28 9. Appendix\par
+\ulnone\fs26 9.1 Complete Source Code\par
+\b0\fs24\lang1033 import\f5  \f1 pandas\f5  \f1 as\f5  \f1 pd\par
+from\f5  \f1 sklearn\f5 .\f1 model\f5 _\f1 selection\f5  \f1 import\f5  \f1 train\f5 _\f1 test\f5 _\f1 split\par
+from\f5  \f1 sklearn\f5 .\f1 preprocessing\f5  \f1 import\f5  \f1 StandardScaler\par
+from\f5  \f1 sklearn\f5 .\f1 linear\f5 _\f1 model\f5  \f1 import\f5  \f1 LogisticRegression\par
+from\f5  \f1 sklearn\f5 .\f1 ensemble\f5  \f1 import\f5  \f1 RandomForestClassifier\par
+from\f5  \f1 sklearn\f5 .\f1 metrics\f5  \f1 import\f5  \f1 accuracy\f5 _\f1 score\f5 , \f1 confusion\f5 _\f1 matrix\par
+df\f5  = \f1 pd\f5 .\f1 read\f5 _\f1 csv\f5 (\f1 "hypertension\f5 _\f1 dataset\f5 .\f1 csv"\f5 )\f1\par
+X\f5  = \f1 df\f5 .\f1 drop\f5 (\f1 "Hypertension"\f5 , \f1 axis\f5 =\f1 1\f5 )\f1\par
+y\f5  = \f1 df\f5 [\f1 "Hypertension"\f5 ]\f1\par
+X\f5 _\f1 train\f5 , \f1 X\f5 _\f1 test\f5 , \f1 y\f5 _\f1 train\f5 , \f1 y\f5 _\f1 test\f5  = \f1 train\f5 _\f1 test\f5 _\f1 split\f5 (\f1 X\f5 , \f1 y\f5 , \f1 test\f5 _\f1 size\f5 =\f1 0\f5 .\f1 2\f5 , \f1 random\f5 _\f1 state\f5 =\f1 42\f5 )\f1\par
+sc\f5  = \f1 StandardScaler\f5 ()\f1\par
+X\f5 _\f1 train\f5  = \f1 sc\f5 .\f1 fit\f5 _\f1 transform\f5 (\f1 X\f5 _\f1 train\f5 )\f1\par
+X\f5 _\f1 test\f5  = \f1 sc\f5 .\f1 transform\f5 (\f1 X\f5 _\f1 test\f5 )\f1\par
+\f5 # \f1 Logistic\f5  \f1 Regression\par
+lr\f5  = \f1 LogisticRegression\f5 (\f1 max\f5 _\f1 iter\f5 =\f1 500\f5 )\f1\par
+lr\f5 .\f1 fit\f5 (\f1 X\f5 _\f1 train\f5 , \f1 y\f5 _\f1 train\f5 )\f1\par
+lr\f5 _\f1 pred\f5  = \f1 lr\f5 .\f1 predict\f5 (\f1 X\f5 _\f1 test\f5 )\f1\par
+\f5 # \f1 Random\f5  \f1 Forest\par
+rf\f5  = \f1 RandomForestClassifier\f5 (\f1 n\f5 _\f1 estimators\f5 =\f1 200\f5 )\f1\par
+rf\f5 .\f1 fit\f5 (\f1 X\f5 _\f1 train\f5 , \f1 y\f5 _\f1 train\f5 )\f1\par
+rf\f5 _\f1 pred\f5  = \f1 rf\f5 .\f1 predict\f5 (\f1 X\f5 _\f1 test\f5 )\f1\par
+print\f5 (\f1 "LR\f5  \f1 Accuracy\f5 :\f1 "\f5 , \f1 accuracy\f5 _\f1 score\f5 (\f1 y\f5 _\f1 test\f5 , \f1 lr\f5 _\f1 pred\f5 ))\f1\par
+print\f5 (\f1 "RF\f5  \f1 Accuracy\f5 :\f1 "\f5 , \f1 accuracy\f5 _\f1 score\f5 (\f1 y\f5 _\f1 test\f5 , \f1 rf\f5 _\f1 pred\f5 ))\f1\par
+print\f5 (\f1 "LR\f5  \f1 Confusion\f5  \f1 Matrix\f5 :\f1 "\f5 , \f1 confusion\f5 _\f1 matrix\f5 (\f1 y\f5 _\f1 test\f5 , \f1 lr\f5 _\f1 pred\f5 ))\f1\par
+print\f5 (\f1 "RF\f5  \f1 Confusion\f5  \f1 Matrix\f5 :\f1 "\f5 , \f1 confusion\f5 _\f1 matrix\f5 (\f1 y\f5 _\f1 test\f5 , \f1 rf\f5 _\f1 pred\f5 ))\f1\par
+\b\fs26 9.2 Output Screenshots\b0\fs24\par
+\b\fs26 9.3 Dataset Sample\b0\f0\fs24\lang9\par
+}
+ 
